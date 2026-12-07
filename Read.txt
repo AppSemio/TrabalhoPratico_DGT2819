@@ -1,0 +1,20 @@
+# Trabalho Prático - DGT2819: Persistência de dados com Python
+
+Projeto desenvolvido para leitura de documentos de texto, extração de palavras e ordenação alfabética visando a criação de um glossário de termos.
+
+## Comparativo de Performance
+
+Antes de definir o algoritmo final, foram realizados testes de tempo de execução com três abordagens diferentes sobre o mesmo conjunto de dados:
+
+| Algoritmo / Método | Tempo de Execução |
+| :--- | :--- |
+| **Sort Nativo (`list.sort()`)** | `0.000007 s` |
+| **Selection Sort** | `0.000084 s` |
+| **Bubble Sort** | `0.000151 s` |
+
+Com base nos resultados, o método nativo `sort()` foi mantido no script final `kdd.py` por apresentar desempenho superior.
+
+## Arquivos do Projeto
+* `kdd.py`: Script principal de leitura, ordenação e gravação.
+* `loremipsum.txt`: Arquivo de entrada utilizado nos testes.
+* `palavras_ordenadas.txt`: Arquivo de saída gerado com as palavras ordenadas.
